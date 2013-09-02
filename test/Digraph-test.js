@@ -1,4 +1,4 @@
-var assert = require("chai").assert,
+var assert = require("./assert"),
     Digraph = require("..").Digraph;
 
 describe("Digraph", function() {
