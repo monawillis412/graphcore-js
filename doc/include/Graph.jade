@@ -1,16 +1,16 @@
 - var graph = "graph", Graph = "Graph";
 - var directed = false;
 
-h2#Graph Graph
+h2(id="#{Graph}") #{Graph}
 :markdown
-    The `Graph` class represents an [undirected][] [multigraph][].
+    The `#{Graph}` class represents an [undirected][] [multigraph][].
 
-    Subsequent examples in this section assume that `Graph` has been required
+    Subsequent examples in this section assume that `#{Graph}` has been required
     as follows:
 
     ```js
-    var Graph = require("graphlib").Graph;
-    var graph = new Graph();
+    var #{Graph} = require("graphlib").#{Graph};
+    var #{graph} = new #{Graph}();
     ```
 
     [undirected]: https://en.wikipedia.org/wiki/Undirected_graph

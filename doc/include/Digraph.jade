@@ -1,16 +1,16 @@
 - var graph = "digraph", Graph = "Digraph";
 - var directed = true;
 
-h2#Digraph Digraph
+h2(id="#{Graph}") #{Graph}
 :markdown
-    The `Digraph` class represents a [directed][] [multigraph][].
+    The `#{Graph}` class represents a [directed][] [multigraph][].
 
-    Subsequent examples in this section assume that `Digraph` has been required
+    Subsequent examples in this section assume that `#{Graph}` has been required
     as follows:
 
     ```js
-    var Digraph = require("graphlib").Digraph;
-    var digraph = new Digraph();
+    var #{Graph} = require("graphlib").#{Graph};
+    var #{graph} = new #{Graph}();
     ```
 
     [directed]: https://en.wikipedia.org/wiki/Directed_graph
