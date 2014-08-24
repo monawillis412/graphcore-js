@@ -1,4 +1,5 @@
-var expect = require("../chai").expect,
+var _ = require("lodash"),
+    expect = require("../chai").expect,
     Graph = require("../..").Graph,
     Digraph = require("../..").Digraph,
     preorder = require("../..").alg.preorder;
@@ -17,7 +18,7 @@ describe("alg.preorder", function() {
     g.setEdge("c", "e");
 
     var result = preorder(g, "a");
-    expect(result.sort()).to.eql(["a", "b", "c", "d", "e"]);
+    expect(_.sortBy(result)).to.eql(["a", "b", "c", "d", "e"]);
     expect(result.indexOf("a")).to.be.lt(result.indexOf("b"));
     expect(result.indexOf("a")).to.be.lt(result.indexOf("c"));
     expect(result.indexOf("c")).to.be.lt(result.indexOf("d"));
@@ -38,7 +39,7 @@ describe("alg.preorder", function() {
     g.setEdge("c", "e");
 
     var result = preorder(g, "a");
-    expect(result.sort()).to.eql(["a", "b", "c", "d", "e"]);
+    expect(_.sortBy(result)).to.eql(["a", "b", "c", "d", "e"]);
     expect(result.indexOf("a")).to.be.lt(result.indexOf("b"));
     expect(result.indexOf("a")).to.be.lt(result.indexOf("c"));
     expect(result.indexOf("c")).to.be.lt(result.indexOf("d"));
